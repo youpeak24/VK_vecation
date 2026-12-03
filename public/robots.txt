@@ -1,0 +1,11 @@
+# robots.txt for https://www.vkvacations.in
+# https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+
+# Private admin console (not for search engines)
+Disallow: /admin
+
+# XML sitemap
+Sitemap: https://www.vkvacations.in/sitemap.xml
