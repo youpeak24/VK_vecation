@@ -17,6 +17,10 @@ interface ImportMetaEnv {
   readonly VITE_SUPPORT_EMAIL?: string;
   readonly VITE_COMPANY_ADDRESS?: string;
 
+  // Social Profiles
+  readonly VITE_SOCIAL_FACEBOOK_URL?: string;
+  readonly VITE_SOCIAL_INSTAGRAM_URL?: string;
+
   // Groq AI Concierge
   readonly VITE_GROQ_API_KEY?: string;
   readonly VITE_GROQ_PRIMARY_MODEL?: string;

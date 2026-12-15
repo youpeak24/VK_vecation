@@ -200,7 +200,7 @@ export const Settings: React.FC = () => {
               </div>
               <div>
                 <h3 className="font-heading font-bold text-base text-[#071B35]">VK AI Concierge & Chatbot Engine</h3>
-                <p className="text-[11px] text-slate-500">Live conversational intelligence powered by Groq LPU Ultra-Fast Inference</p>
+                <p className="text-[11px] text-slate-500">Live AI chat assistant for website visitors</p>
               </div>
             </div>
             <span className="px-3 py-1 rounded-full text-xs font-heading font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center gap-1.5">

@@ -14,9 +14,9 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     category: "Destination Guides",
     author: {
-      name: "Vignesh Kumar",
-      role: "Founder & Lead Travel Strategist",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+      name: "VK Vacations Team",
+      role: "Travel Desk",
+      avatar: "/android-chrome-192x192.png"
     },
     publishedAt: "2026-03-15",
     readingTimeMinutes: 5,
@@ -60,9 +60,9 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     category: "Travel Guides",
     author: {
-      name: "Vignesh Kumar",
-      role: "Lead Travel Strategist",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+      name: "VK Vacations Team",
+      role: "Travel Desk",
+      avatar: "/android-chrome-192x192.png"
     },
     publishedAt: "2026-02-18",
     readingTimeMinutes: 7,

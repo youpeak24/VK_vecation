@@ -61,8 +61,8 @@ export const COMPANY: CompanyConfig = {
   },
   businessHours: "Mon – Sat: 9:30 AM – 7:30 PM | Sun: 10:00 AM – 4:00 PM IST",
   socials: {
-    facebook: "https://facebook.com/vkvacationsofficial",
-    instagram: "https://instagram.com/vkvacationsofficial",
+    facebook: import.meta.env.VITE_SOCIAL_FACEBOOK_URL || "https://www.facebook.com/profile.php?id=61596441312493",
+    instagram: import.meta.env.VITE_SOCIAL_INSTAGRAM_URL || "https://www.instagram.com/vkvacationsofficial/?hl=en",
     youtube: "https://youtube.com/@vkvacationsofficial",
     linkedin: "https://linkedin.com/company/vk-vacations",
     twitter: "https://twitter.com/vkvacations"

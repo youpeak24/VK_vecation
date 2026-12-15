@@ -5,7 +5,7 @@
 -- 1. Staff Users
 INSERT INTO staff_users (id, name, email, password_hash, role, department, phone, status)
 VALUES 
-('usr-admin-01', 'Vignesh Kumar', 'admin@vkvacations.com', '$2b$10$DEMOHASHSECRETADMIN123', 'Super Admin', 'Executive Management', '+91 94440 12345', 'Active'),
+('usr-admin-01', 'Admin User', 'admin@vkvacations.com', '$2b$10$DEMOHASHSECRETADMIN123', 'Super Admin', 'Executive Management', '+91 94440 12345', 'Active'),
 ('usr-mgr-02', 'Kavitha Ranganathan', 'manager@vkvacations.com', '$2b$10$DEMOHASHSECRETMGR123', 'Tour Manager', 'Operations', '+91 98410 98765', 'Active')
 ON CONFLICT (id) DO NOTHING;
 
@@ -40,5 +40,5 @@ ON CONFLICT (id) DO NOTHING;
 -- 6. Audit Logs
 INSERT INTO audit_logs (id, user_name, action, entity, details, ip_address)
 VALUES
-('log-01', 'Vignesh Kumar', 'LOGIN', 'Auth', 'Super admin authenticated into console', '127.0.0.1'),
-('log-02', 'Vignesh Kumar', 'CREATE', 'TourPackage', 'Published package "Maldives Overwater Bliss"', '127.0.0.1');
+('log-01', 'Admin User', 'LOGIN', 'Auth', 'Super admin authenticated into console', '127.0.0.1'),
+('log-02', 'Admin User', 'CREATE', 'TourPackage', 'Published package "Maldives Overwater Bliss"', '127.0.0.1');

@@ -31,7 +31,7 @@ const INITIAL_MESSAGE: ChatMessage = {
   sender: 'assistant',
   text: `Namaste! 🙏 Welcome to **VK Vacations**.
 
-I am your personal **VK AI Travel Concierge**, powered by ultra-fast Groq intelligence. 
+I am your personal **VK AI Travel Concierge**. 
 
 How can I help you plan your dream vacation today?`,
   timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
@@ -482,7 +482,7 @@ export const AIChatbot: React.FC = () => {
 
               {/* Bottom Micro-Bar */}
               <div className="flex items-center justify-between text-[10px] text-slate-400 mt-2 px-1">
-                <span>Powered by Groq Ultra-Fast AI</span>
+                <span>AI Travel Assistant</span>
                 <a
                   href={`https://wa.me/${COMPANY.whatsappNumber}?text=Hello%20VK%20Vacations,%20I%20would%20like%20to%20connect%20with%20a%20travel%20expert.`}
                   target="_blank"

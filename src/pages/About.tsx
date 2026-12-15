@@ -17,12 +17,6 @@ export const About: React.FC = () => {
 
   const team = [
     {
-      name: "Vignesh Kumar",
-      role: "Founder & Managing Director",
-      bio: "With over 18 years across South Indian and international tour operations, Vignesh founded VK Vacations to deliver uncompromising personal attention and honest holiday planning.",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
-    },
-    {
       name: "Kavitha Ranganathan",
       role: "Head of International Operations",
       bio: "Overseeing seamless supplier relations across UAE, Southeast Asia, and Europe, Kavitha ensures high-standard private transfers and verified resort stays.",
@@ -169,7 +163,7 @@ export const About: React.FC = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {team.map((member, i) => (
               <div key={i} className="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-md p-6 text-center space-y-4">
                 <div className="w-24 h-24 rounded-full overflow-hidden mx-auto border-4 border-[#EAF6FF] shadow-md">

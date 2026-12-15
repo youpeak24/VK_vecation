@@ -148,10 +148,10 @@ describe('sign-in', () => {
       body: JSON.stringify({ email: 'boss@vkvacations.in', password: 'correct-horse-9', returnSecureToken: true }),
     });
     const { localId } = await res.json();
-    await ownerWriteAdminDoc(localId, { name: 'Vignesh Kumar', email: 'boss@vkvacations.in', role: 'Super Admin', active: true });
+    await ownerWriteAdminDoc(localId, { name: 'Admin User', email: 'boss@vkvacations.in', role: 'Super Admin', active: true });
 
     const user = await m.auth.login('boss@vkvacations.in', 'correct-horse-9');
-    assert.equal(user.name, 'Vignesh Kumar');
+    assert.equal(user.name, 'Admin User');
     assert.equal(user.role, 'Super Admin');
     assert.ok(user.avatar.startsWith('data:image/svg+xml'));
     assert.equal(m.auth.isAuthenticated(), true);
@@ -207,18 +207,18 @@ describe('admin session (live Firestore data)', () => {
   it('updates enquiry status and assignment, with an audit trail by the real user', async () => {
     const enquiry = m.api.enquiries.getAll()[0];
     m.api.enquiries.updateStatus(enquiry.id, 'Contacted', 'Called customer');
-    m.api.enquiries.assignStaff(enquiry.id, 'Vignesh Kumar');
+    m.api.enquiries.assignStaff(enquiry.id, 'Admin User');
     const logs = await waitFor(() => {
       const all = m.api.auditLogs.getAll();
       return all.some((l) => l.details.includes('Assigned to')) && all;
     }, 'audit logs streamed');
     const log = logs.find((l) => l.details.includes('Status updated to Contacted'));
-    assert.equal(log.userName, 'Vignesh Kumar');
+    assert.equal(log.userName, 'Admin User');
     assert.equal(log.userRole, 'Super Admin');
     assert.ok(log.userId);
     const saved = m.stores.enquiries.find(enquiry.id);
     assert.equal(saved.status, 'Contacted');
-    assert.equal(saved.assignedTo, 'Vignesh Kumar');
+    assert.equal(saved.assignedTo, 'Admin User');
   });
 
   it('creates bookings with collision-safe references, and computes metrics', async () => {
